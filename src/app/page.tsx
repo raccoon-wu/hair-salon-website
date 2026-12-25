@@ -7,6 +7,7 @@ import LandingPage from "@/Screen_Components/Landing";
 import Footer from "@/Screen_Components/Footer";
 import Gallery from "@/Screen_Components/Gallery";
 import Reviews from "@/Screen_Components/Reviews";
+import ClosedBanner from "@/Screen_Components/ClosedBanner";
 import Loading from "@/Screen_Components/Loading";
 
 import M_Landing from "@/Mobile_Components/M_Landing"
@@ -76,6 +77,7 @@ export default function Home() {
     <>
         {isMobile ? (
         <>
+          <ClosedBanner/>
           <M_Landing/>
           <M_OptionBar/>
           <M_About/>

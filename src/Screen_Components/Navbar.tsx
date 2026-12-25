@@ -1,5 +1,6 @@
 "use client"; 
 import "../app/globals.css";
+import ClosedBanner from "@/Screen_Components/ClosedBanner";
 import { RiScissorsFill } from "react-icons/ri";
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
@@ -15,6 +16,7 @@ export default function Navbar() {
     return (
       <>
       <div className="flex flex-col overflow-x-hidden fixed z-50">
+          <ClosedBanner/>
           <motion.div 
           variants={{
             hidden:  {opacity: 0, y:-20}, 

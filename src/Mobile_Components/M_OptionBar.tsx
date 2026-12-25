@@ -45,11 +45,11 @@ export default function OptionBars () {
         }   else {
             if (showOverlay) {
                 // overlayed top state
-                barsClassname = ' fixed top-6 md-phone:top-8 z-50 left-6 md-phone:left-8 bg-zinc-600 animate-scale h-12 w-12 md-phone:h-16 md-phone:w-16 rounded-full z-50 transition-colors duration-200 ';
+                barsClassname = ' fixed top-16 md-phone:top-[4.5rem] z-50 left-6 md-phone:left-8 bg-zinc-600 animate-scale h-12 w-12 md-phone:h-16 md-phone:w-16 rounded-full z-50 transition-colors duration-200 ';
                 overlayClassname = 'fixed top-4 left-1/2 transform -translate-x-1/2 flex flex-col ';
             }   else {
                 // neutral top state
-                barsClassname = ' absolute top-6 md-phone:top-8 z-50 left-6 h-12 w-12 md-phone:h-16 md-phone:w-16 md-phone:left-8 animate-scale ';
+                barsClassname = ' absolute top-16 md-phone:top-[4.5rem] z-50 left-6 h-12 w-12 md-phone:h-16 md-phone:w-16 md-phone:left-8 animate-scale ';
                 overlayClassname = '';
             }
         }
